@@ -63,7 +63,6 @@ Results appear in a table, can be exported as JSON or copied individually.
 - **Cookies expire** after ~12 hours. Re-export from LinkedIn to refresh.
 - **No user data is stored or transmitted** - cookies stay in browser memory, temporary files are deleted after each scan.
 
-
 ## Tech Stack
 
 - **Frontend**: Next.js (plain JSX, no TypeScript/Tailwind)
