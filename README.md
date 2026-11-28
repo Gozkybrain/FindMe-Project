@@ -20,6 +20,7 @@ npm install
 npm run dev
 ```
 
+
 ## How It Works
 
 ### Step 1 - Export Your LinkedIn Cookies
