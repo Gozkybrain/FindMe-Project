@@ -2,6 +2,7 @@
 
 FindMe lets you search LinkedIn for targeted profiles using **your own LinkedIn session cookies**. No APIs, no third-party data brokers, no cloud dependency, no paid services. Everything runs locally.
 
+
 ## Two Versions
 
 ### 1. Desktop App (.dmg / .exe)
